@@ -1,3 +1,4 @@
+HEAD
 Module 03 – Web Application Security
 
 Project Overview
@@ -62,4 +63,4 @@ Conclusion
 
 This project provided practical experience with web application security testing, identifying security misconfigurations, configuring HTTP security headers, and verifying remediation using OWASP ZAP.
 
-Note: Final ZAP scan findings should be documented based on the exported final scan report.
+
