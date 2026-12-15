@@ -1,0 +1,25 @@
+MODULE 3 - WEB SECURITY
+
+Tool Used: OWASP ZAP
+
+Target Website:
+http://127.0.0.1:8000
+
+Objective:
+To identify security vulnerabilities and
+check HTTP security headers.
+
+Vulnerabilities Identified:
+
+1. CSP: Failure to Define Directive with No Fallback
+2. Server Leaks Version Information via Server Header
+
+Screenshots:
+1. zap-security-alerts.png
+2. csp-vulnerability.png
+3. server-version-leak.png
+
+Conclusion:
+OWASP ZAP was used to scan the local web
+application and identify potential security
+misconfigurations.

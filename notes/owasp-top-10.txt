@@ -1,0 +1,75 @@
+OWASP TOP 10 – WEB APPLICATION SECURITY
+
+Introduction
+
+OWASP stands for Open Worldwide Application Security Project.
+
+OWASP provides security guidance to help developers identify and prevent web application vulnerabilities.
+
+OWASP Top 10 (2025)
+
+1. Broken Access Control
+
+Users can access information or functions they are not authorized to use.
+
+Prevention: Apply proper access controls.
+
+2. Security Misconfiguration
+
+Incorrect security settings can create security weaknesses.
+
+Prevention: Use secure configurations and disable unnecessary services.
+
+3. Software Supply Chain Failures
+
+Vulnerabilities in software dependencies and development processes can affect application security.
+
+Prevention: Use trusted and updated software components.
+
+4. Cryptographic Failures
+
+Sensitive information is not properly protected.
+
+Prevention: Use strong encryption and secure data storage.
+
+5. Injection
+
+Attackers insert harmful commands or input into an application.
+
+Prevention: Validate input and use parameterized queries.
+
+6. Insecure Design
+
+Security is not properly considered when designing an application.
+
+Prevention: Follow secure design principles.
+
+7. Authentication Failures
+
+Weak login systems can allow unauthorized access.
+
+Prevention: Use strong passwords and multi-factor authentication.
+
+8. Software or Data Integrity Failures
+
+Software or data can be changed without proper verification.
+
+Prevention: Verify software and data integrity.
+
+9. Security Logging and Alerting Failures
+
+Security events are not properly recorded or monitored.
+
+Prevention: Maintain security logs and alerts.
+
+10. Mishandling of Exceptional Conditions
+
+Applications do not handle unexpected errors safely.
+
+Prevention: Use proper error handling and avoid exposing sensitive information.
+
+Conclusion
+
+OWASP Top 10 helps developers understand common web application security risks. Learning these vulnerabilities helps improve application security and protect user information.
+
+END OF OWASP TOP 10 NOTES

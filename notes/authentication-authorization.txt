@@ -1,0 +1,13 @@
+AUTHENTICATION AND AUTHORIZATION
+
+Authentication:
+Verifies the identity of a user.
+Example: Login using username and password.
+
+Authorization:
+Determines what resources a user can access.
+Example: Admin can manage users.
+
+Conclusion:
+Authentication checks who you are.
+Authorization checks what you can do.
